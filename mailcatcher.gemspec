@@ -40,7 +40,7 @@ Gem::Specification.new do |s|
   s.add_dependency "sinatra", "~> 4.2", ">= 4.2.1"
   s.add_dependency "sqlite3", "~> 2.0"
   s.add_dependency "thin", "~> 2.0"
-  s.add_dependency "websocket-driver", "~> 0.8.2"
+  s.add_dependency "websocket-driver", "~> 0.9.2"
 
   s.add_development_dependency "capybara"
   s.add_development_dependency "capybara-screenshot"
